@@ -69,3 +69,4 @@ Provide all necessary files
 Include clear comments explaining each part of the code
 
 Ensure the app is ready to deploy on Vercel using Expo Web
+
