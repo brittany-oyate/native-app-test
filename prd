@@ -1,0 +1,71 @@
+PRD Prompt: 
+
+Create a mobile-first recipe discovery app using Expo and React Native.
+
+The app should feel like a real mobile app, not a traditional website, and must be compatible with Expo Web so it can be deployed on Vercel.
+
+App Requirements:
+
+Use Expo with React Native
+
+Use functional components and hooks
+
+Mobile-first layout (single column, touch-friendly UI)
+
+Use only React Native components (View, Text, Pressable, ScrollView, etc.)
+
+Features:
+
+Home screen that displays a random recipe
+
+Button to fetch a new random recipe
+
+Recipe card that shows:
+
+Recipe name
+
+Image
+
+Category
+
+Instructions
+
+Ingredients list
+
+Loading state while data is fetching
+
+Error handling if the API request fails
+
+API:
+
+Use the TheMealDB open API (no API key required):
+
+https://www.themealdb.com/api/json/v1/1/random.php
+
+Styling:
+
+Mobile app look and feel
+
+Max width of 430px and centered on web
+
+Rounded cards
+
+Large readable text
+
+Touch-friendly buttons
+
+Deployment Readiness:
+
+Project must run with npx expo start
+
+Must support expo export:web
+
+No platform-specific native APIs
+
+Output:
+
+Provide all necessary files
+
+Include clear comments explaining each part of the code
+
+Ensure the app is ready to deploy on Vercel using Expo Web
